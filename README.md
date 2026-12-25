@@ -38,6 +38,7 @@ See each repository for its implementation scope, prerequisites and limitations.
 | National Entrepreneurship Challenge | IIT Bombay | Finalist · 5th place (May 2025) |
 | Anveshan 2025 Research Competition | GB Pant University | Finalist · 1st place (Nov 2025) |
 | CODE 1 Hackathon | IIT Delhi | Finalist · 3rd place (Mar 2026) |
+| VICE PRESIDENT OF ECELL | HNBGU | 2026 |
 
 ## Current focus
 
